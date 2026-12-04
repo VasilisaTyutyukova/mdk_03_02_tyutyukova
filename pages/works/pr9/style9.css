@@ -1,0 +1,152 @@
+.line {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    font-size: 0;
+}
+.line li {
+    display: inline-block;
+    background-color: #f8c8dc;
+    color: #333;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    margin-right: 40px;
+    font-size: 18px;
+}
+
+.links {
+    margin-bottom: 20px;
+}
+.links a {
+    display: block;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 5px;
+    width: 200px;
+}
+
+.blocks {
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+.blocks div {
+    display: inline;
+    background-color: red;
+    color: black;
+    padding: 20px 15px;
+    margin-right: 30px;
+}
+
+.blocks .non {
+    display: none; 
+}
+
+.links-markers {
+    margin-bottom: 20px;
+}
+.links-markers a {
+    display: list-item;
+    list-style-type: none;
+    list-style-position: inside;
+    background-color: #000000;
+    color: white;
+    text-decoration: underline;
+    padding: 10px;
+    width: 170px;
+}
+
+.image::before {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 80px;
+    background-image: url('img/weather-sun.jpg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.post1 {
+    background-color: #930303;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.post1 .image::before {
+    float: left;
+    margin-right: 15px;
+}
+
+.post2 {
+    background-color: #930303;
+    color: white;
+    padding: 15px;
+    overflow: hidden;
+}
+.post2 .image::before {
+    float: right;
+    margin-left: 15px;
+}
+
+.post1 h2, .post2 h2 {
+    color: white;
+    margin-top: 0;
+}
+
+.weather {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 450px;
+    overflow: hidden;
+}
+
+.weather-item {
+    float: left;
+    width: 33.33%;
+    text-align: center;
+    box-sizing: border-box; 
+    border-right: 5px solid white; 
+}
+
+.weather-date {
+    background-color: #00a2c7;
+    color: white;
+    font-size: 22px;
+    padding: 8px 0;
+    letter-spacing: 2px;
+}
+
+.weather-item img {
+    margin: 15px 0 10px 0;
+    height: 80px;
+    object-fit: contain;
+}
+
+.weather-temp {
+    font-size: 28px;
+    color: #000000;
+    padding-bottom: 15px;
+}
+
+.back-container {
+    width: 100%;
+    margin: 20px auto;
+    text-align: left;
+}
+.back-btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.back-btn:hover {
+    background-color: #2980b9;
+}

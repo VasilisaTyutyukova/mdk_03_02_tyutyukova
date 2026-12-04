@@ -18,6 +18,31 @@ header {
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
+.site-logo-block {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 0;
+}
+
+.logo-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 15px;
+}
+
+.site-logo {
+    height: 50px;
+    width: auto;
+}
+
+.site-logo-block h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
 .back-container {
     width: 60%;
     margin: 20px auto;
@@ -96,15 +121,11 @@ nav ul li a:hover {
 }
 
 .block h2 {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Roboto', sans-serif;
     font-size: 22px;
     font-weight: bold;
     color: #333;
     margin-bottom: 15px;
-}
-
-.text-content {
-    overflow: hidden;
 }
 
 .block-img {
@@ -115,6 +136,7 @@ nav ul li a:hover {
 }
 
 .block p {
+    font-family: 'Roboto', sans-serif;
     font-size: 15px;
     line-height: 1.5;
     text-align: justify;
